@@ -1,0 +1,48 @@
+{
+  "title": "Get In Touch",
+  "subtitle": "Have a project in mind or want to discuss a potential collaboration? I'd love to hear from you.",
+  "form": {
+    "namePlaceholder": "John Doe",
+    "emailPlaceholder": "john@example.com",
+    "subjectPlaceholder": "Project Inquiry",
+    "messagePlaceholder": "Tell me about your project...",
+    "buttonText": "Send Message"
+  },
+  "contactInfo": [
+    {
+      "label": "Email",
+      "value": "perwriters@gmail.com",
+      "href": "mailto:perwriters@gmail.com",
+      "icon": "Mail"
+    },
+    {
+      "label": "Phone",
+      "value": "+25471599017",
+      "href": "tel:+25471599017",
+      "icon": "Phone"
+    },
+    {
+      "label": "Location",
+      "value": "Nairobi, Kenya",
+      "icon": "MapPin"
+    }
+  ],
+  "officeHours": {
+    "title": "Office Hours",
+    "hours": [
+      {
+        "days": "Monday - Friday",
+        "time": "24-7"
+      },
+      {
+        "days": "Saturday",
+        "time": "Open"
+      },
+      {
+        "days": "Sunday",
+        "time": "Open"
+      }
+    ],
+    "note": "I typically respond to emails within 12 hours during business days."
+  }
+}

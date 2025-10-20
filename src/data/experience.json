@@ -1,0 +1,43 @@
+{
+  "title": "Experience",
+  "subtitle": "My professional journey and career highlights in web development and design.",
+  "experiences": [
+    {
+      "order": 1,
+      "role": "Frontend Developer",
+      "company": "Tech Solutions Inc.",
+      "startdate": "2022-01-01",
+      "enddate": "Present",
+      "description": "Led the development of a new e-commerce platform, focusing on performance and user experience.",
+      "achieve": [
+        { "item": "Increased conversion rate by 15% through A/B testing and UI improvements." },
+        { "item": "Reduced page load time by 40% by optimizing assets and implementing lazy loading." }
+      ],
+      "tech": [
+        { "tagItem": "React" },
+        { "tagItem": "Next.js" },
+        { "tagItem": "TypeScript" },
+        { "tagItem": "Tailwind CSS" }
+      ],
+      "website": "https://example.com"
+    },
+    {
+      "order": 2,
+      "role": "UI/UX Designer",
+      "company": "Creative Minds",
+      "startdate": "2020-06-01",
+      "enddate": "2021-12-31",
+      "description": "Designed user interfaces for various web and mobile applications, ensuring a consistent and intuitive user experience.",
+      "achieve": [
+        { "item": "Created a new design system, improving design consistency and development speed." },
+        { "item": "Conducted user research to inform design decisions, resulting in higher user satisfaction." }
+      ],
+      "tech": [
+        { "tagItem": "Figma" },
+        { "tagItem": "Adobe XD" },
+        { "tagItem": "Sketch" }
+      ],
+      "website": "https://example.com"
+    }
+  ]
+}

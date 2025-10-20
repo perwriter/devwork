@@ -1,0 +1,25 @@
+{
+  "name": "Kimiri Peter",
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/perwriter/",
+      "icon": "Github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kimiri-peter-macharia/",
+      "icon": "Linkedin"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://x.com/petermasharia",
+      "icon": "Twitter"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:perwriters@gmail.com",
+      "icon": "Mail"
+    }
+  ]
+}

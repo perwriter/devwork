@@ -1,0 +1,27 @@
+{
+  "title": "About Me",
+  "subtitle": "Get to know more about me, my background, and what drives my passion for web development.",
+  "location": "Nairobi, Kenya",
+  "email": "perwriters@gmail.com",
+  "resumeUrl": "#",
+  "bio": [
+    "I'm Kimiri Peter, a passionate website developer with over 3 years of experience creating modern, responsive web applications. I specialize in frontend development with a strong focus on user experience and performance optimization.",
+    "My journey in web development began during my university years, where I discovered my passion for creating digital experiences. Since then, I've worked with various clients and companies to bring their visions to life through clean code and intuitive design."
+  ],
+  "approach": "I believe that great websites are a perfect blend of aesthetics and functionality. My development process focuses on creating solutions that not only look great but also provide seamless user experiences across all devices. I'm committed to writing clean, maintainable code and staying up-to-date with the latest web technologies and best practices.",
+  "education": [
+    {
+      "degree": "ALX africa Software Engineering Program",
+      "institution": "ALX Africa, 2024"
+    },
+    {
+      "degree": "Bachelor of Science in industrial chemistry with Management",
+      "institution": "Kenyatta Unversity University, 2018-2024"
+    },
+    {
+      "degree": "Web Development Bootcamp",
+      "institution": "Youtube, Daily"
+    }
+  ],
+  "interests": ["Travel", "UI Design", "Web Development", "Reading", "Music"]
+}

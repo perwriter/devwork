@@ -1,0 +1,24 @@
+{
+  "title": "Skills",
+  "subtitle": "My technical expertise and proficiency across various technologies and tools.",
+  "categories": [
+    { "id": "frontend", "name": "Frontend", "icon": "Code" },
+    { "id": "backend", "name": "Backend", "icon": "Database" },
+    { "id": "design", "name": "Design", "icon": "Palette" },
+    { "id": "tools", "name": "DevOps & Tools", "icon": "Layers" }
+  ],
+  "skills": [
+    { "name": "React.js", "icon": "ReactIcon", "category": "frontend" },
+    { "name": "Next.js", "icon": "NextjsIcon", "category": "frontend" },
+    { "name": "JavaScript", "icon": "JavaScriptIcon", "category": "frontend" },
+    { "name": "TypeScript", "icon": "TypeScriptIcon", "category": "frontend" },
+    { "name": "HTML5", "icon": "Html5Icon", "category": "frontend" },
+    { "name": "CSS3", "icon": "Css3Icon", "category": "frontend" },
+    { "name": "Tailwind CSS", "icon": "TailwindCssIcon", "category": "frontend" },
+    { "name": "Node.js", "icon": "Server", "category": "backend" },
+    { "name": "Supabase", "icon": "Database", "category": "backend" },
+    { "name": "Figma", "icon": "Palette", "category": "design" },
+    { "name": "Git & GitHub", "icon": "Code", "category": "tools" },
+    { "name": "Vercel", "icon": "Layers", "category": "tools" }
+  ]
+}

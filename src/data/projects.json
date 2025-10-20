@@ -1,0 +1,62 @@
+{
+  "title": "My Projects",
+  "subtitle": "Explore my latest work and creative solutions across various technologies and industries.",
+  "projects": [
+    {
+      "title": "E-commerce Platform",
+      "description": "A full-featured e-commerce platform with a modern UI and a blazing fast backend.",
+      "projectImage": {
+        "url": "https://picsum.photos/seed/project1/800/600"
+      },
+      "url": "#",
+      "stack": [
+        { "tagItem": "Next.js" },
+        { "tagItem": "React" },
+        { "tagItem": "Tailwind" },
+        { "tagItem": "Supabase" }
+      ],
+      "featured": "active"
+    },
+    {
+      "title": "Portfolio Website",
+      "description": "A personal portfolio website to showcase my work and skills.",
+      "projectImage": {
+        "url": "https://picsum.photos/seed/project2/800/600"
+      },
+      "url": "#",
+      "stack": [
+        { "tagItem": "React" },
+        { "tagItem": "Shadcn" }
+      ],
+      "featured": "active"
+    },
+    {
+      "title": "SaaS Dashboard",
+      "description": "A dashboard for a software-as-a-service application.",
+      "projectImage": {
+        "url": "https://picsum.photos/seed/project3/800/600"
+      },
+      "url": "#",
+      "stack": [
+        { "tagItem": "Next.js" },
+        { "tagItem": "Tailwind" },
+        { "tagItem": "Shadcn" }
+      ],
+      "featured": "inactive"
+    },
+    {
+      "title": "Blog Platform",
+      "description": "A content management system for a blog.",
+      "projectImage": {
+        "url": "https://picsum.photos/seed/project4/800/600"
+      },
+      "url": "#",
+      "stack": [
+        { "tagItem": "React" },
+        { "tagItem": "Supabase" }
+      ],
+      "featured": "inactive"
+    }
+  ],
+  "filters": ["all", "React", "Next.js", "Tailwind", "Supabase", "Shadcn"]
+}
